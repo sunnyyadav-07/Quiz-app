@@ -1,0 +1,137 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #031e4f;
+}
+.card {
+  background-color: rgb(213, 231, 248);
+  width: 40%;
+  margin: 5rem auto;
+  padding: 1.4rem;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  box-shadow: 0px 0px 40px rgb(9, 9, 9);
+}
+header {
+  font-size: 2rem;
+  font-weight: 550;
+  border-bottom: solid;
+  padding-bottom: 10px;
+  text-align: center;
+}
+.question {
+  font-size: 1.5rem;
+  font-weight: 500;
+  padding-bottom: 13px;
+}
+.option {
+  margin-bottom: 1rem;
+  padding: 0.8rem;
+  border-radius: 8px;
+}
+.option:hover {
+  background-color: rgb(16, 15, 15);
+  color: aliceblue;
+  transition: all 0.23s ease-in-out;
+}
+.nextForm,
+#playAgain {
+  text-align: center;
+}
+button {
+  padding: 0.5rem 4rem;
+  font-size: 1.3rem;
+  background-color: #031e4f;
+  color: aliceblue;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.nextForm {
+  display: none;
+}
+.no-hover .option:hover {
+  background-color: rgb(213, 231, 248);
+  color: black;
+}
+.quizSection {
+  display: none;
+}
+.infoFromUser {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  position: relative;
+  /* display: none; */
+}
+.infoFromUser input {
+  padding: 0.7rem 1rem;
+  border-radius: 0.3rem;
+  border: none;
+  font-size: 1rem;
+}
+label {
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+.endResult p {
+  margin-bottom: 2rem;
+  font-size: 1.5rem;
+}
+.endResult {
+  display: none;
+}
+.quizCategory,
+.difficultyLvl {
+  background-color: white;
+  padding: 0.7rem 1.3rem;
+  border-radius: 0.3rem;
+  height: 40px;
+  border: none;
+  font-size: 1rem;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.categories,
+.levels {
+  position: absolute;
+  background-color: rgb(213, 231, 248);
+  overflow: auto;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  padding: 0.5rem 1rem;
+  top: 2.7rem;
+  left: 6rem;
+  border-radius: 5px;
+  width: 64%;
+}
+.levels {
+  position: absolute;
+  top: 6rem;
+  left: 6rem;
+}
+.displayNone {
+  display: none;
+}
+.categories p:hover,
+.levels p:hover {
+  background-color: aliceblue;
+}
+.quizCategory:hover,
+.difficultyLvl:hover {
+  background-color: rgba(248, 236, 236, 0.479);
+}
+.categories p,
+.levels p {
+  padding: 0.3rem 0.6rem;
+  border-radius: 5px;
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <header>Simple Quiz App</header>
+        <div class="quizSection">
+          <div class="quiz">
+            <div class="question"></div>
+          </div>
+          <div class="allOptions">
+            <div class="option"></div>
+            <div class="option"></div>
+            <div class="option"></div>
+            <div class="option"></div>
+          </div>
+        </div>
+        <form class="infoFromUser">
+          <div class="quizCategory">
+            <p>choose the category</p>
+            <p><i class="fa-solid fa-caret-down"></i></p>
+          </div>
+          <div class="categories displayNone">
+            <p>sport_and_leisure</p>
+            <p>society_and_culture</p>
+            <p>science</p>
+            <p>music</p>
+            <p>history</p>
+            <p>geography</p>
+            <p>general_knowledge</p>
+            <p>food_and_drink</p>
+            <p>film_and_tv</p>
+            <p>arts_and_literature</p>
+          </div>
+          <!-- <label for="category">Category : </label>
+          <input
+            type="text"
+            id="category"
+            placeholder="enter the quiz category..."
+          /> -->
+          <div class="difficultyLvl">
+            <p>choose the level</p>
+            <p><i class="fa-solid fa-caret-down"></i></p>
+          </div>
+          <div class="levels displayNone">
+            <p>Easy</p>
+            <p>Medium</p>
+            <p>Difficult</p>
+          </div>
+          <!-- <label for="quizLevel">Quiz level : </label>
+          <input
+            type="text"
+            id="quizLevel"
+            placeholder="enter the quiz level..."
+          /> -->
+          <!-- <label for="quizLimit">Quiz limit : </label> -->
+          <input
+            type="text"
+            id="quizLimit"
+            placeholder="enter the quiz limit..."
+          />
+          <button class="submitBtn">Submit</button>
+        </form>
+
+        <form class="nextForm">
+          <button class="nextQuizBtn">Next</button>
+        </form>
+        <div class="endResult">
+          <p></p>
+          <form action="" id="playAgain">
+            <button class="restartBtn">Play again</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
